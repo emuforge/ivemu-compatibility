@@ -1,1 +1,535 @@
-[]
+[
+  {
+    "id": "abpa-backgammon",
+    "name": "ABPA Backgammon"
+  },
+  {
+    "id": "advanced-dungeons-dragons",
+    "name": "Advanced Dungeons & Dragons"
+  },
+  {
+    "id": "advanced-dungeons-dragons-treasure-of-tarmin",
+    "name": "Advanced Dungeons & Dragons - Treasure of Tarmin"
+  },
+  {
+    "id": "armor-battle",
+    "name": "Armor Battle"
+  },
+  {
+    "id": "astrosmash",
+    "name": "Astrosmash"
+  },
+  {
+    "id": "atlantis",
+    "name": "Atlantis"
+  },
+  {
+    "id": "auto-racing",
+    "name": "Auto Racing"
+  },
+  {
+    "id": "b-17-bomber",
+    "name": "B-17 Bomber"
+  },
+  {
+    "id": "beamrider",
+    "name": "Beamrider"
+  },
+  {
+    "id": "beauty-the-beast",
+    "name": "Beauty & the Beast"
+  },
+  {
+    "id": "blockade-runner",
+    "name": "Blockade Runner"
+  },
+  {
+    "id": "body-slam-super-pro-wrestling",
+    "name": "Body Slam! - Super Pro Wrestling"
+  },
+  {
+    "id": "bomb-squad",
+    "name": "Bomb Squad"
+  },
+  {
+    "id": "boxing",
+    "name": "Boxing"
+  },
+  {
+    "id": "bump-n-jump",
+    "name": "Bump 'n' Jump"
+  },
+  {
+    "id": "burgertime",
+    "name": "BurgerTime"
+  },
+  {
+    "id": "buzz-bombers",
+    "name": "Buzz Bombers"
+  },
+  {
+    "id": "carnival",
+    "name": "Carnival"
+  },
+  {
+    "id": "centipede",
+    "name": "Centipede"
+  },
+  {
+    "id": "championship-tennis",
+    "name": "Championship Tennis"
+  },
+  {
+    "id": "checkers",
+    "name": "Checkers"
+  },
+  {
+    "id": "chip-shot-super-pro-golf",
+    "name": "Chip Shot - Super Pro Golf"
+  },
+  {
+    "id": "commando",
+    "name": "Commando"
+  },
+  {
+    "id": "congo-bongo",
+    "name": "Congo Bongo"
+  },
+  {
+    "id": "defender",
+    "name": "Defender"
+  },
+  {
+    "id": "demon-attack",
+    "name": "Demon Attack"
+  },
+  {
+    "id": "dig-dug",
+    "name": "Dig Dug"
+  },
+  {
+    "id": "diner",
+    "name": "Diner"
+  },
+  {
+    "id": "donkey-kong",
+    "name": "Donkey Kong"
+  },
+  {
+    "id": "donkey-kong-junior",
+    "name": "Donkey Kong Junior"
+  },
+  {
+    "id": "dracula",
+    "name": "Dracula"
+  },
+  {
+    "id": "dragonfire",
+    "name": "Dragonfire"
+  },
+  {
+    "id": "dreadnaught-factor-the",
+    "name": "Dreadnaught Factor, The"
+  },
+  {
+    "id": "duncan-s-thin-ice",
+    "name": "Duncan's Thin Ice"
+  },
+  {
+    "id": "electric-company-the-math-fun",
+    "name": "Electric Company, The - Math Fun"
+  },
+  {
+    "id": "electric-company-the-word-fun",
+    "name": "Electric Company, The - Word Fun"
+  },
+  {
+    "id": "fathom",
+    "name": "Fathom"
+  },
+  {
+    "id": "frog-bog",
+    "name": "Frog Bog",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
+  },
+  {
+    "id": "frogger",
+    "name": "Frogger"
+  },
+  {
+    "id": "happy-trails",
+    "name": "Happy Trails"
+  },
+  {
+    "id": "horse-racing",
+    "name": "Horse Racing"
+  },
+  {
+    "id": "hover-force",
+    "name": "Hover Force"
+  },
+  {
+    "id": "ice-trek",
+    "name": "Ice Trek"
+  },
+  {
+    "id": "jetsons-ways-with-words-the",
+    "name": "Jetsons' Ways with Words, The"
+  },
+  {
+    "id": "kool-aid-man",
+    "name": "Kool-Aid Man"
+  },
+  {
+    "id": "lady-bug",
+    "name": "Lady Bug"
+  },
+  {
+    "id": "las-vegas-poker-blackjack",
+    "name": "Las Vegas Poker & Blackjack"
+  },
+  {
+    "id": "las-vegas-roulette",
+    "name": "Las Vegas Roulette"
+  },
+  {
+    "id": "learning-fun-i-math-master-factor-fun",
+    "name": "Learning Fun I - Math Master, Factor Fun"
+  },
+  {
+    "id": "learning-fun-ii-word-wizard-memory-fun",
+    "name": "Learning Fun II - Word Wizard, Memory Fun"
+  },
+  {
+    "id": "lock-n-chase",
+    "name": "Lock 'N' Chase"
+  },
+  {
+    "id": "loco-motion",
+    "name": "Loco-Motion"
+  },
+  {
+    "id": "major-league-baseball",
+    "name": "Major League Baseball"
+  },
+  {
+    "id": "masters-of-the-universe-the-power-of-he-man",
+    "name": "Masters of the Universe - The Power of He-Man"
+  },
+  {
+    "id": "melody-blaster",
+    "name": "Melody Blaster"
+  },
+  {
+    "id": "microsurgeon",
+    "name": "Microsurgeon"
+  },
+  {
+    "id": "mind-strike",
+    "name": "Mind Strike"
+  },
+  {
+    "id": "minotaur",
+    "name": "Minotaur"
+  },
+  {
+    "id": "mission-x",
+    "name": "Mission X"
+  },
+  {
+    "id": "motocross",
+    "name": "Motocross"
+  },
+  {
+    "id": "mountain-madness-super-pro-skiing",
+    "name": "Mountain Madness - Super Pro Skiing"
+  },
+  {
+    "id": "mouse-trap",
+    "name": "Mouse Trap"
+  },
+  {
+    "id": "mr-basic-meets-bits-n-bytes",
+    "name": "Mr. BASIC Meets Bits 'N Bytes"
+  },
+  {
+    "id": "nasl-soccer",
+    "name": "NASL Soccer"
+  },
+  {
+    "id": "nba-basketball",
+    "name": "NBA Basketball"
+  },
+  {
+    "id": "nfl-football",
+    "name": "NFL Football"
+  },
+  {
+    "id": "nhl-hockey",
+    "name": "NHL Hockey"
+  },
+  {
+    "id": "night-stalker",
+    "name": "Night Stalker"
+  },
+  {
+    "id": "nova-blast",
+    "name": "Nova Blast"
+  },
+  {
+    "id": "pac-man",
+    "name": "Pac-Man"
+  },
+  {
+    "id": "pba-bowling",
+    "name": "PBA Bowling"
+  },
+  {
+    "id": "pga-golf",
+    "name": "PGA Golf"
+  },
+  {
+    "id": "pinball",
+    "name": "Pinball"
+  },
+  {
+    "id": "pitfall",
+    "name": "Pitfall!"
+  },
+  {
+    "id": "pole-position",
+    "name": "Pole Position"
+  },
+  {
+    "id": "popeye",
+    "name": "Popeye"
+  },
+  {
+    "id": "q-bert",
+    "name": "Q-bert"
+  },
+  {
+    "id": "reversi",
+    "name": "Reversi"
+  },
+  {
+    "id": "river-raid",
+    "name": "River Raid"
+  },
+  {
+    "id": "royal-dealer",
+    "name": "Royal Dealer"
+  },
+  {
+    "id": "safecracker",
+    "name": "Safecracker"
+  },
+  {
+    "id": "scooby-doo-s-maze-chase",
+    "name": "Scooby Doo's Maze Chase"
+  },
+  {
+    "id": "sea-battle",
+    "name": "Sea Battle"
+  },
+  {
+    "id": "sewer-sam",
+    "name": "Sewer Sam"
+  },
+  {
+    "id": "shark-shark",
+    "name": "Shark! Shark!"
+  },
+  {
+    "id": "sharp-shot",
+    "name": "Sharp Shot"
+  },
+  {
+    "id": "slam-dunk-super-pro-basketball",
+    "name": "Slam Dunk - Super Pro Basketball"
+  },
+  {
+    "id": "slap-shot-super-pro-hockey",
+    "name": "Slap Shot - Super Pro Hockey"
+  },
+  {
+    "id": "snafu",
+    "name": "SNAFU"
+  },
+  {
+    "id": "space-armada",
+    "name": "Space Armada"
+  },
+  {
+    "id": "space-battle",
+    "name": "Space Battle"
+  },
+  {
+    "id": "space-hawk",
+    "name": "Space Hawk"
+  },
+  {
+    "id": "space-spartans",
+    "name": "Space Spartans"
+  },
+  {
+    "id": "spiker-super-pro-volleyball",
+    "name": "Spiker - Super Pro Volleyball"
+  },
+  {
+    "id": "stadium-mud-buggies",
+    "name": "Stadium Mud Buggies"
+  },
+  {
+    "id": "stampede",
+    "name": "Stampede"
+  },
+  {
+    "id": "star-strike",
+    "name": "Star Strike",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
+  },
+  {
+    "id": "star-wars-the-empire-strikes-back",
+    "name": "Star Wars - The Empire Strikes Back"
+  },
+  {
+    "id": "sub-hunt",
+    "name": "Sub Hunt",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
+  },
+  {
+    "id": "super-cobra",
+    "name": "Super Cobra"
+  },
+  {
+    "id": "super-pro-decathlon",
+    "name": "Super Pro Decathlon"
+  },
+  {
+    "id": "super-pro-football",
+    "name": "Super Pro Football"
+  },
+  {
+    "id": "swords-serpents",
+    "name": "Swords & Serpents"
+  },
+  {
+    "id": "tennis",
+    "name": "Tennis"
+  },
+  {
+    "id": "thin-ice",
+    "name": "Thin Ice"
+  },
+  {
+    "id": "thunder-castle",
+    "name": "Thunder Castle"
+  },
+  {
+    "id": "tower-of-doom",
+    "name": "Tower of Doom"
+  },
+  {
+    "id": "triple-action",
+    "name": "Triple Action"
+  },
+  {
+    "id": "triple-challenge-chess-checkers-backgammon",
+    "name": "Triple Challenge - Chess, Checkers, Backgammon"
+  },
+  {
+    "id": "tron-deadly-discs",
+    "name": "TRON Deadly Discs"
+  },
+  {
+    "id": "tron-maze-a-tron",
+    "name": "TRON Maze-A-Tron"
+  },
+  {
+    "id": "tron-solar-sailer",
+    "name": "TRON Solar Sailer"
+  },
+  {
+    "id": "tropical-trouble",
+    "name": "Tropical Trouble"
+  },
+  {
+    "id": "truckin",
+    "name": "Truckin'"
+  },
+  {
+    "id": "turbo",
+    "name": "Turbo"
+  },
+  {
+    "id": "tutankham",
+    "name": "Tutankham"
+  },
+  {
+    "id": "us-ski-team-skiing",
+    "name": "US Ski Team Skiing"
+  },
+  {
+    "id": "uscf-chess",
+    "name": "USCF Chess",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
+  },
+  {
+    "id": "utopia",
+    "name": "Utopia"
+  },
+  {
+    "id": "vectron",
+    "name": "Vectron"
+  },
+  {
+    "id": "venture",
+    "name": "Venture"
+  },
+  {
+    "id": "white-water",
+    "name": "White Water!"
+  },
+  {
+    "id": "world-championship-baseball",
+    "name": "World Championship Baseball",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
+  },
+  {
+    "id": "world-cup-soccer",
+    "name": "World Cup Soccer"
+  },
+  {
+    "id": "world-series-major-league-baseball",
+    "name": "World Series Major League Baseball"
+  },
+  {
+    "id": "worm-whomper",
+    "name": "Worm Whomper"
+  },
+  {
+    "id": "zaxxon",
+    "name": "Zaxxon"
+  }
+]
