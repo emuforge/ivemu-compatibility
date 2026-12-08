@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "ivemu",
+  "system": "intv",
+  "system_name": "Intellivision",
+  "about": "An Intellivision emulator in Rust, written from scratch, with its own EXEC and GROM.",
+  "source": "emuforge/ivemu",
+  "docs": "/ivemu/",
+  "media": "/ivemu-compatibility/"
+}
