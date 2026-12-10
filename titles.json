@@ -1,7 +1,12 @@
 [
   {
     "id": "abpa-backgammon",
-    "name": "ABPA Backgammon"
+    "name": "ABPA Backgammon",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
   },
   {
     "id": "advanced-dungeons-dragons",
@@ -149,12 +154,7 @@
   },
   {
     "id": "frog-bog",
-    "name": "Frog Bog",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "Frog Bog"
   },
   {
     "id": "frogger",
@@ -214,7 +214,12 @@
   },
   {
     "id": "major-league-baseball",
-    "name": "Major League Baseball"
+    "name": "Major League Baseball",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
   },
   {
     "id": "masters-of-the-universe-the-power-of-he-man",
@@ -222,7 +227,12 @@
   },
   {
     "id": "melody-blaster",
-    "name": "Melody Blaster"
+    "name": "Melody Blaster",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
   },
   {
     "id": "microsurgeon",
@@ -254,7 +264,12 @@
   },
   {
     "id": "mr-basic-meets-bits-n-bytes",
-    "name": "Mr. BASIC Meets Bits 'N Bytes"
+    "name": "Mr. BASIC Meets Bits 'N Bytes",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
   },
   {
     "id": "nasl-soccer",
@@ -262,7 +277,12 @@
   },
   {
     "id": "nba-basketball",
-    "name": "NBA Basketball"
+    "name": "NBA Basketball",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
   },
   {
     "id": "nfl-football",
@@ -334,7 +354,12 @@
   },
   {
     "id": "sea-battle",
-    "name": "Sea Battle"
+    "name": "Sea Battle",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
   },
   {
     "id": "sewer-sam",
@@ -448,7 +473,12 @@
   },
   {
     "id": "triple-challenge-chess-checkers-backgammon",
-    "name": "Triple Challenge - Chess, Checkers, Backgammon"
+    "name": "Triple Challenge - Chess, Checkers, Backgammon",
+    "known": [
+      {
+        "problem": "garbled"
+      }
+    ]
   },
   {
     "id": "tron-deadly-discs",
