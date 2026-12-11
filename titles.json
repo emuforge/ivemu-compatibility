@@ -214,12 +214,7 @@
   },
   {
     "id": "major-league-baseball",
-    "name": "Major League Baseball",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "Major League Baseball"
   },
   {
     "id": "masters-of-the-universe-the-power-of-he-man",
@@ -264,12 +259,7 @@
   },
   {
     "id": "mr-basic-meets-bits-n-bytes",
-    "name": "Mr. BASIC Meets Bits 'N Bytes",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "Mr. BASIC Meets Bits 'N Bytes"
   },
   {
     "id": "nasl-soccer",
@@ -277,12 +267,7 @@
   },
   {
     "id": "nba-basketball",
-    "name": "NBA Basketball",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "NBA Basketball"
   },
   {
     "id": "nfl-football",
@@ -354,12 +339,7 @@
   },
   {
     "id": "sea-battle",
-    "name": "Sea Battle",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "Sea Battle"
   },
   {
     "id": "sewer-sam",
@@ -415,12 +395,7 @@
   },
   {
     "id": "star-strike",
-    "name": "Star Strike",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "Star Strike"
   },
   {
     "id": "star-wars-the-empire-strikes-back",
@@ -428,12 +403,7 @@
   },
   {
     "id": "sub-hunt",
-    "name": "Sub Hunt",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "Sub Hunt"
   },
   {
     "id": "super-cobra",
@@ -473,12 +443,7 @@
   },
   {
     "id": "triple-challenge-chess-checkers-backgammon",
-    "name": "Triple Challenge - Chess, Checkers, Backgammon",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "Triple Challenge - Chess, Checkers, Backgammon"
   },
   {
     "id": "tron-deadly-discs",
@@ -514,12 +479,7 @@
   },
   {
     "id": "uscf-chess",
-    "name": "USCF Chess",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "USCF Chess"
   },
   {
     "id": "utopia",
@@ -539,12 +499,7 @@
   },
   {
     "id": "world-championship-baseball",
-    "name": "World Championship Baseball",
-    "known": [
-      {
-        "problem": "garbled"
-      }
-    ]
+    "name": "World Championship Baseball"
   },
   {
     "id": "world-cup-soccer",
